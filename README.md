@@ -45,11 +45,11 @@ Put a link like that in a pull request description, a comment, or a file matched
 
 ## Where receipts come from
 
-Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job. Free tier: every metered tool gets one free successful call per network per UTC day, plus 3 shared continue calls per day. One free wrap-up handover per day, and pickup, receipt verification, and tool discovery are always free. [Day Pass](https://zambo.dev/day-pass/): $0.99, unlimited for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job. Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. [Day Pass](https://zambo.dev/day-pass/): $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
 
 Want receipts on your own AI work so this check has something to verify? https://zambo.dev/add/?ref=verify-action
 
-Free tier: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Need more? The $0.99 Day Pass makes it unlimited for 24 hours: https://zambo.dev/day-pass/
+Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Handover pickup is always free. After the trial: the $0.99 Day Pass covers 24 hours: https://zambo.dev/day-pass/
 
 ## License
 
