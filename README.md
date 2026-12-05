@@ -1,5 +1,7 @@
 # Verify Zambo receipts (GitHub Action)
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 [![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 
 A GitHub Action that checks every Zambo receipt link in a pull request, and every receipt file you point it at, and fails the build if any does not verify. If an agent or a teammate claims work is done and links a receipt as proof, this action makes CI check the proof instead of trusting the claim.
