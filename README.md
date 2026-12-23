@@ -1,6 +1,6 @@
 # Verify Zambo receipts (GitHub Action)
 
-**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
 [![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 
@@ -47,11 +47,11 @@ Put a link like that in a pull request description, a comment, or a file matched
 
 ## Where receipts come from
 
-Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job. Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. [Day Pass](https://zambo.dev/day-pass/): $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Zambo is the verifiable work layer for AI: 154 tools behind one MCP endpoint, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job. Free trial: 72 hours from the first successful work tool, started by calling request_trial inside the MCP (https://zambo.dev/mcp) with your email and opening the confirmation link it sends you, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. [Day Pass](https://zambo.dev/day-pass/): $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
 
 Want receipts on your own AI work so this check has something to verify? https://zambo.dev/add/?ref=verify-action
 
-Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Handover pickup is always free. After the trial: the $0.99 Day Pass covers 24 hours: https://zambo.dev/day-pass/
+Free trial: 72 hours from the first successful work tool, started by calling request_trial inside the MCP (https://zambo.dev/mcp) with your email and opening the confirmation link it sends you, no card and no account. Handover pickup is always free. After the trial: the $0.99 Day Pass covers 24 hours: https://zambo.dev/day-pass/
 
 ## License
 
